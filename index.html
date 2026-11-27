@@ -55,7 +55,6 @@ h2{font-size:clamp(1.5rem,4.6vw,2.4rem);line-height:1.15;font-weight:800;margin:
 .card p{color:var(--mut);font-size:.9rem}
 .rv{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
 .rv.on{opacity:1;transform:none}
-/* resumen + precio arriba */
 .resumen{max-width:640px;margin:26px auto 0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 22px}
 .resumen p{font-weight:700;margin-bottom:8px}
 .resumen ul{list-style:none;display:grid;gap:8px;color:var(--mut);font-size:.94rem}
@@ -66,7 +65,6 @@ h2{font-size:clamp(1.5rem,4.6vw,2.4rem);line-height:1.15;font-weight:800;margin:
 .precio-top b{font-size:1.5rem;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
 .precio-top .sub{display:block;color:var(--mut);font-size:.92rem;margin-top:2px}
 .bonos-mini{margin-top:10px;font-size:.86rem;color:var(--gold);font-weight:700}
-/* bonos */
 details.lock{margin-top:26px;background:var(--card);border:2px dashed var(--k);border-radius:22px;padding:20px;text-align:left}
 details.lock summary{cursor:pointer;list-style:none;text-align:center;font-weight:800;font-size:1.15rem;animation:sh 2s infinite;min-height:44px}
 details.lock summary::-webkit-details-marker{display:none}
@@ -77,7 +75,6 @@ details.lock li b{color:var(--tx)}
 details.lock li:before{content:"🎁";position:absolute;left:0}
 .vl{display:inline-block;margin-left:6px;color:var(--gold);font-weight:800;font-size:.8rem;text-decoration:line-through}
 .hot{display:inline-block;margin-top:18px;background:var(--gold);color:#2a1500;font-weight:800;border-radius:99px;padding:8px 16px;font-size:.85rem}
-/* paquetes */
 .pk{background:var(--card);border-radius:24px;padding:22px;margin-top:22px;text-align:left;border:1px solid var(--line);position:relative;overflow:hidden}
 .pk h3{font-size:1.25rem}
 .pk p{color:var(--mut);font-size:.92rem;margin-top:6px}
@@ -111,9 +108,7 @@ details.lock li:before{content:"🎁";position:absolute;left:0}
 .stack .big{background:none;color:#fff;-webkit-text-fill-color:#fff;font-size:2.8rem}
 .stack s{opacity:.7}
 .stack .btn-w{background:#fff;color:#8b3dff;animation:none;box-shadow:0 8px 30px rgba(0,0,0,.25)}
-/* testimonios */
 .testi{display:grid;gap:20px;margin-top:30px;text-align:left}
-@media (min-width:760px){ .testi{grid-template-columns:1fr} }
 .tcard{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden}
 .tcard img{display:block;width:100%;aspect-ratio:1179/664;object-fit:cover}
 .tcard .body{padding:20px 22px 22px}
@@ -123,7 +118,6 @@ details.lock li:before{content:"🎁";position:absolute;left:0}
 .tcard .who{margin-top:10px;color:var(--mut);font-size:.9rem}
 .tcard .who b{color:var(--tx)}
 .stars{color:var(--gold);letter-spacing:.2em;font-size:.9rem;margin-bottom:8px}
-/* plan */
 .lv{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;margin-top:8px;text-align:left;font-size:.85rem}
 .lv .bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden}
 .lv .bar i{display:block;height:100%;background:var(--g);width:0;transition:width 1.4s}
@@ -132,7 +126,6 @@ details.lock li:before{content:"🎁";position:absolute;left:0}
 .ejemplo b{color:var(--gold)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
 .chip{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:10px 16px;font-size:.9rem}
-/* plantilla (oferta opcional, después del plan) */
 .up{margin-top:6px;border-radius:24px;padding:3px;background:linear-gradient(135deg,#ffc65c,#ff3d9a,#8b3dff);text-align:left}
 .up>div{background:var(--card);border-radius:22px;padding:24px;text-align:center}
 .up .tg{display:inline-block;background:var(--gold);color:#2a1500;font-weight:800;font-size:.72rem;letter-spacing:.1em;border-radius:99px;padding:5px 14px}
@@ -145,15 +138,13 @@ details.lock li:before{content:"🎁";position:absolute;left:0}
 .ck{list-style:none;display:grid;gap:12px;margin:24px auto 0;max-width:520px;text-align:left}
 .ck li{padding-left:34px;position:relative}
 .ck li:before{content:"✓";position:absolute;left:0;width:24px;height:24px;border-radius:50%;background:var(--g);display:grid;place-items:center;font-size:.8rem;color:#fff}
-/* FAQ */
 .faq{max-width:720px;margin:26px auto 0;text-align:left;display:grid;gap:12px}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 20px}
 .faq summary{cursor:pointer;list-style:none;font-weight:700;padding:14px 26px 14px 0;position:relative;min-height:48px;display:flex;align-items:center}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary:after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--k);font-weight:800}
-.faq details[open ] summary:after{content:"–"}
+.faq details[open] summary:after{content:"–"}
 .faq details p{color:var(--mut);font-size:.93rem;padding:0 0 16px}
-/* contador */
 .cd{display:flex;gap:10px;justify-content:center;margin:18px 0;flex-wrap:wrap}
 .cd div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;min-width:68px}
 .cd b{display:block;font-size:1.6rem}
@@ -170,78 +161,246 @@ details.lock li:before{content:"🎁";position:absolute;left:0}
 <body>
 <div class="orb o1"></div><div class="orb o2"></div>
 
-<!-- HERO + VIDEO -->
+<!-- HERO -->
 <section style="padding-top:28px;padding-bottom:20px">
   <div class="frame" style="margin-top:0">
     <div class="in">
-      <img class="hero-img" src="TU_IMAGEN_AQUI.jpg" alt="AiviralImpacto" />
+      <!-- Reemplaza este src por tu imagen real -->
+      <img class="hero-img" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1600&q=80" alt="AiviralImpacto" />
     </div>
   </div>
-</section>
+  <p class="tag" style="margin-top:26px">Método AiviralImpacto</p>
+  <h1>Publica menos. <em>Viraliza más.</em> Con IA.</h1>
+  <p class="l" style="margin-top:14px">El sistema que convierte una idea en 30 piezas de contenido listas para publicar en menos de 20 minutos al día.</p>
 
-<!-- ============================================
-     SECCIÓN EDUCATIVA ACTUALIZADA
-     (reemplaza la frase original:
-     "nadie sabe cuánto dura, trabajos inestables,
-     la juventud no es eterna")
-     ============================================ -->
-<section class="rv" id="porque-ahora">
-  <span class="tag">La realidad del creador digital</span>
-  <h2>El algoritmo no espera.<br><em>Tu ventana de oportunidad sí se cierra.</em></h2>
-  <p class="l">
-    Cada día que pasa sin publicar contenido optimizado con IA, alguien más
-    está ocupando el espacio que podría ser tuyo. No es exageración: es matemática de plataformas.
+  <!-- CTA principal -->
+  <div style="margin-top:26px">
+    <a class="btn" href="#oferta">Quiero mi acceso ahora →</a>
+  </div>
+
+  <!-- Resumen -->
+  <div class="resumen">
+    <p>Esto es lo que desbloqueas hoy:</p>
+    <ul>
+      <li>Banco de 120 prompts virales probados</li>
+      <li>Plantillas de guiones para Reels y TikTok</li>
+      <li>Calendario editorial de 90 días</li>
+      <li>Mini-curso de edición con IA (7 lecciones)</li>
+    </ul>
+    <p class="alt">Acceso inmediato · Pago único · Sin suscripciones</p>
+  </div>
+
+  <p class="precio-top">
+    <b>$27 USD</b>
+    <span class="sub">antes <s style="color:var(--mut)">$97</s> · Oferta de lanzamiento</span>
   </p>
+  <p class="bonos-mini">🎁 4 bonos incluidos (valor $180)</p>
 
-  <div class="grid" style="margin-top:32px">
-    <div class="card">
-      <div class="ic">📉</div>
-      <h3>El 73% del contenido viral muere en 48h</h3>
-      <p>Las plataformas premian la <b>consistencia algorítmica</b>. Un creador que publica 3 veces por semana supera 8x más rápido a quien publica "cuando puede".</p>
-    </div>
-    <div class="card">
-      <div class="ic">⏳</div>
-      <h3>La IA comprime lo que antes tomaba años</h3>
-      <p>Lo que a un creador tradicional le tomaba <b>6 meses de prueba y error</b>, con un sistema de IA bien estructurado se logra en <b>3-4 semanas</b>. Pero solo si empiezas.</p>
-    </div>
-    <div class="card">
-      <div class="ic">🎯</div>
-      <h3>El nicho se satura, no se espera</h3>
-      <p>Cada mes que pasa, la barrera de entrada sube. <b>Los primeros 10.000 creadores</b> de cada nicho se quedan con el 80% de la audiencia. El resto compite por migajas.</p>
-    </div>
-    <div class="card">
-      <div class="ic">💡</div>
-      <h3>No necesitas talento. Necesitas sistema.</h3>
-      <p>El 90% de los creadores que fracasan no es por falta de creatividad: es por <b>falta de un proceso replicable</b> que la IA ya puede darte hoy.</p>
-    </div>
-  </div>
+  <!-- Bonos desbloqueables -->
+  <details class="lock">
+    <summary>👀 Mira los 4 bonos ocultos</summary>
+    <ul>
+      <li><b>Bono 1 · 50 hooks que retienen</b><span class="vl">$49</span></li>
+      <li><b>Bono 2 · Plantilla de calendario en Notion</b><span class="vl">$39</span></li>
+      <li><b>Bono 3 · Biblioteca de música sin copyright</b><span class="vl">$47</span></li>
+      <li><b>Bono 4 · Guía de monetización con IA</b><span class="vl">$45</span></li>
+    </ul>
+    <div style="text-align:center"><span class="hot">Solo hoy · Bonos incluidos gratis</span></div>
+  </details>
+</section>
 
-  <div class="ejemplo" style="margin-top:28px;text-align:center">
-    <b>Dato real:</b> Creadores que adoptaron flujos de trabajo con IA en 2024 reportaron
-    un <b>+340% de alcance promedio</b> en sus primeros 90 días, según estudios de
-    HubSpot &amp; Creator Economy Report.
-    <br><br>
-    <b>La pregunta no es "¿y si falla?" — es "¿cuánto me cuesta seguir esperando?"</b>
-  </div>
-
-  <div class="chips" style="margin-top:24px">
-    <span class="chip">✓ Sin experiencia previa</span>
-    <span class="chip">✓ Sin equipo</span>
-    <span class="chip">✓ Sin invertir en ads</span>
-    <span class="chip">✓ 30 min/día</span>
+<!-- BENEFICIOS -->
+<section class="rv">
+  <p class="tag">Por qué funciona</p>
+  <h2>Un sistema, <em>no más suerte</em></h2>
+  <div class="grid">
+    <div class="card"><div class="ic">⚡</div><h3>Rápido</h3><p>Crea contenido en minutos con flujos de IA probados.</p></div>
+    <div class="card"><div class="ic">🎯</div><h3>Enfocado</h3><p>Contenido que atrae a tu cliente ideal, no a cualquiera.</p></div>
+    <div class="card"><div class="ic">🔁</div><h3>Repetible</h3><p>Sigue el calendario de 90 días y no vuelvas a improvisar.</p></div>
   </div>
 </section>
-<!-- ============================================
-     FIN SECCIÓN EDUCATIVA ACTUALIZADA
-     ============================================ -->
+
+<!-- PAQUETES -->
+<section id="oferta" class="rv">
+  <p class="tag">Elige tu paquete</p>
+  <h2>Tu acceso a <em>AiviralImpacto</em></h2>
+
+  <div class="pk">
+    <span class="ribbon">MÁS VENDIDO</span>
+    <h3>Paquete Esencial</h3>
+    <p>Para empezar a publicar con IA esta misma semana. <b>120 prompts + plantillas base.</b></p>
+    <div class="vis">
+      <div class="mail"><i></i><span>Prompt: "Reel viral de 15s"</span></div>
+      <div class="mail"><i></i><span>Plantilla de guion</span></div>
+      <div class="mail"><i></i><span>Calendario 90 días</span></div>
+    </div>
+    <div class="price"><span class="old">$97</span><span class="now">$27 USD</span></div>
+    <div style="margin-top:16px"><a class="btn" href="#checkout">Comprar Esencial →</a></div>
+  </div>
+
+  <div class="pk">
+    <h3>Paquete Pro</h3>
+    <p>Todo el esencial + <b>curso de edición con IA</b> y comunidad privada.</p>
+    <div class="vis">
+      <div class="pages">
+        <div class="pg"><b></b><s></s><s style="width:80%"></s><u></u></div>
+        <div class="pg"><b></b><s></s><s style="width:60%"></s><u></u></div>
+        <div class="pg"><b></b><s></s><s style="width:90%"></s><u></u></div>
+        <div class="pg"><b></b><s></s><s style="width:70%"></s><u></u></div>
+      </div>
+    </div>
+    <div class="price"><span class="old">$197</span><span class="now">$67 USD</span></div>
+    <div style="margin-top:16px"><a class="btn" href="#checkout">Comprar Pro →</a></div>
+  </div>
+
+  <div class="pk">
+    <h3>Paquete Agencia</h3>
+    <p>Para creadores y negocios: <b>licencia comercial + mentoría 1:1</b>.</p>
+    <div class="vis">
+      <div class="shelf">
+        <div class="bk" style="height:110px;background:#8b3dff">PROMPTS</div>
+        <div class="bk" style="height:90px;background:#ff3d9a">GUIONES</div>
+        <div class="bk" style="height:120px;background:#ffc65c;color:#2a1500">BONOS</div>
+        <div class="bk" style="height:80px;background:#25d366">MENTORÍA</div>
+      </div>
+    </div>
+    <div class="price"><span class="old">$497</span><span class="now">$197 USD</span></div>
+    <div style="margin-top:16px"><a class="btn" href="#checkout">Comprar Agencia →</a></div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="rv">
+  <p class="tag">Resultados reales</p>
+  <h2>Lo que dicen <em>los creadores</em></h2>
+  <div class="testi">
+    <div class="tcard">
+      <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1200&q=80" alt="Testimonio 1" />
+      <div class="body">
+        <div class="stars">★★★★★</div>
+        <blockquote>Pasé de 3 publicaciones por semana a 21 sin sentir que trabajo más. Mi alcance se multiplicó por 8 en dos meses.</blockquote>
+        <p class="who"><b>María G.</b> · Creadora de contenido</p>
+      </div>
+    </div>
+    <div class="tcard">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80" alt="Testimonio 2" />
+      <div class="body">
+        <div class="stars">★★★★★</div>
+        <blockquote>Los prompts son oro puro. El calendario de 90 días me quitó la ansiedad de "qué publico hoy".</blockquote>
+        <p class="who"><b>Carlos R.</b> · Coach de negocios</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section class="rv">
+  <p class="tag">Plan de acción</p>
+  <h2>Tu primera semana con <em>IA</em></h2>
+  <div style="max-width:600px;margin:24px auto 0">
+    <div class="lv"><span>Día 1</span><div class="bar"><i style="--w:100%"></i></div><span>Setup</span></div>
+    <div class="lv"><span>Día 2</span><div class="bar"><i style="--w:80%"></i></div><span>Prompts</span></div>
+    <div class="lv"><span>Día 3</span><div class="bar"><i style="--w:60%"></i></div><span>Guiones</span></div>
+    <div class="lv"><span>Día 4</span><div class="bar"><i style="--w:40%"></i></div><span>Edición</span></div>
+    <div class="lv"><span>Día 5</span><div class="bar"><i style="--w:20%"></i></div><span>Publica</span></div>
+  </div>
+  <div class="ejemplo">
+    <b>Ejemplo real:</b> "Cómo generé 30 ideas de Reels en 12 minutos con un solo prompt y las programé para toda la semana."
+  </div>
+  <div class="chips">
+    <span class="chip">#IA</span>
+    <span class="chip">#Contenido</span>
+    <span class="chip">#Reels</span>
+    <span class="chip">#TikTok</span>
+    <span class="chip">#Productividad</span>
+  </div>
+</section>
+
+<!-- UPSELL -->
+<section class="rv">
+  <p class="tag">Oferta opcional</p>
+  <h2>Lleva tu sistema <em>al siguiente nivel</em></h2>
+  <div class="up">
+    <div>
+      <span class="tg">SOLO ESTA PÁGINA</span>
+      <div class="pr"><s>$197</s> $47</div>
+      <h3>Plantilla "Máquina de Virales"</h3>
+      <p>Dashboard en Notion + automatizaciones listas para clonar.</p>
+      <div class="bx">Incluye <b>2 sesiones en vivo</b> y acceso de por vida.</div>
+      <div style="margin-top:18px"><a class="btn" href="#checkout">Añadir a mi pedido →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="rv">
+  <p class="tag">Dudas</p>
+  <h2>Preguntas <em>frecuentes</em></h2>
+  <div class="faq">
+    <details><summary>¿Necesito saber de IA?</summary><p>No. Todo está explicado paso a paso, desde cero.</p></details>
+    <details><summary>¿Cuánto tiempo necesito al día?</summary><p>Con 20 minutos puedes mantener el sistema funcionando.</p></details>
+    <details><summary>¿Hay garantía?</summary><p>Sí, 7 días de garantía de devolución sin preguntas.</p></details>
+    <details><summary>¿El pago es único?</summary><p>Sí. Pagas una vez y accedes de por vida, sin suscripciones.</p></details>
+  </div>
+</section>
+
+<!-- CONTADOR + CTA FINAL -->
+<section class="rv" id="checkout">
+  <p class="tag">Última llamada</p>
+  <h2>La oferta termina <em>pronto</em></h2>
+  <div class="cd">
+    <div><b id="d">00</b><span>DÍAS</span></div>
+    <div><b id="h">00</b><span>HORAS</span></div>
+    <div><b id="m">00</b><span>MIN</span></div>
+    <div><b id="s">00</b><span>SEG</span></div>
+  </div>
+  <div class="stack">
+    <p style="font-size:.85rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700">Acceso completo</p>
+    <div class="big"><s>$97</s> $27</div>
+    <p style="margin-top:6px;opacity:.9">Pago único · Acceso inmediato · Garantía 7 días</p>
+    <div style="margin-top:18px"><a class="btn btn-w" href="#checkout">Sí, quiero mi acceso →</a></div>
+  </div>
+  <ul class="ck">
+    <li>120 prompts virales probados</li>
+    <li>Plantillas de guiones y calendario</li>
+    <li>Mini-curso de edición con IA</li>
+    <li>4 bonos (valor $180) gratis</li>
+  </ul>
+</section>
+
+<!-- BARRA CTA FIJA -->
+<div class="bar2">
+  <a class="btn" href="#oferta">Quiero mi acceso por $27 →</a>
+</div>
+
+<!-- WHATSAPP FLOTANTE -->
+<a class="wa" href="https://wa.me/00000000000?text=Hola,%20quiero%20info%20de%20AiviralImpacto" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.3-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.8.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+  Escríbenos
+</a>
+
+<p class="fine">© 2026 AiviralImpacto · Todos los derechos reservados. Este sitio no forma parte de Google, Facebook ni Meta. Los resultados pueden variar.</p>
 
 <script>
-const io = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); }
-  });
-}, { threshold: 0.12 });
-document.querySelectorAll('.rv').forEach(el => io.observe(el));
+// Reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// Contador regresivo 48h persistente
+const key='aivi_deadline';
+let dl=localStorage.getItem(key);
+if(!dl){dl=Date.now()+48*3600*1000;localStorage.setItem(key,dl)}else{dl=+dl}
+const $=id=>document.getElementById(id);
+function tick(){
+  let diff=dl-Date.now();
+  if(diff<0){diff=0;localStorage.removeItem(key)}
+  const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+  $('d').textContent=String(d).padStart(2,'0');
+  $('h').textContent=String(h).padStart(2,'0');
+  $('m').textContent=String(m).padStart(2,'0');
+  $('s').textContent=String(s).padStart(2,'0');
+}
+tick();setInterval(tick,1000);
 </script>
 </body>
 </html>
