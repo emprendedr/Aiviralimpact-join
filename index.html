@@ -147,8 +147,18 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--p3);outline-offset:
 /* Footer */
 footer{padding:60px 20px 120px;text-align:center;border-top:1px solid var(--line);color:var(--mut);font-size:14px;max-width:760px;margin:auto}
 footer a{color:var(--p3);font-weight:700;text-decoration:none}
+
 @media(max-width:820px){section{padding:64px 0}.calc{grid-template-columns:1fr}.panel{padding:28px 22px}}
-@media(max-width:600px){.count{gap:8px}.count div{min-width:0;flex:1}.num{font-size:34px}.btn{padding:18px 30px;font-size:16px}.wa-float{padding:12px 16px;font-size:13px}.bono{flex-direction:column;gap:6px}}
+@media(max-width:600px){
+  .count{gap:8px}
+  .count div{min-width:0;flex:1}
+  .num{font-size:34px}
+  .btn{padding:18px 30px;font-size:16px}
+  .wa-float{padding:12px 16px;font-size:13px}
+  .bono{flex-direction:column;gap:6px}
+  /* Evita que el botón de WhatsApp tape el botón de la oferta en móviles */
+  .offer .btn { margin-bottom: 50px; }
+}
 </style>
 </head>
 <body>
@@ -191,7 +201,7 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
   </div>
 </header>
 
-<!-- VIDEO TUTORIAL + FORMULARIO (debajo del segundo video) -->
+<!-- VIDEO TUTORIAL + FORMULARIO -->
 <section>
   <div class="wrap">
     <h2 class="title">Descubre los detalles de los <span class="grad">beneficios y cómo comenzar</span></h2>
@@ -238,7 +248,7 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
   </div>
 </section>
 
-<!-- PLANTILLA PREMIUM (NUEVA SECCIÓN) -->
+<!-- PLANTILLA PREMIUM -->
 <section>
   <div class="wrap">
     <h2 class="title">Gana extra con la <span class="grad">Plantilla Premium</span></h2>
@@ -379,12 +389,12 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
   </div>
 </section>
 
-<!-- OFERTA -->
+<!-- OFERTA (ACTUALIZADA A $30.00) -->
 <section>
   <div class="wrap">
     <div class="offer">
       <p class="old">$49.99</p>
-      <div class="price">$0</div>
+      <div class="price">$30.00</div> <!-- AQUÍ SE CAMBIÓ EL PRECIO -->
       <h2>Tu acceso a Wealth Step by Step</h2>
       <p>Comienza hoy con el sistema paso a paso.</p>
       <div class="earn"><h3>💡 Aprende a monetizar con IA</h3></div>
