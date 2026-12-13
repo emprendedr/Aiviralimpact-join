@@ -94,7 +94,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--p3);outline-offset:
 .count div{min-width:104px;padding:18px 10px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid var(--line);text-align:center;color:var(--mut);font-size:14px}
 .num{display:block;font-size:44px;color:#fff}
 
-/* NUEVA CALCULADORA MEJORADA */
+/* CALCULADORA MEJORADA */
 .calc{display:grid;grid-template-columns:1fr 1.2fr;gap:32px;align-items:start}
 .panel{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:28px;padding:38px}
 .ctl{margin-bottom:38px}
@@ -231,13 +231,14 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
 <!-- MEMBRESÍA -->
 <section>
   <div class="wrap">
-    <h2 class="title">¿Qué es <span class="grad">Aiviralana</span>?</h2>
+    <h2 class="title">¿Qué es <span class="grad">Wealth Step by Step</span>?</h2>
     <p class="sub">Una comunidad para aprender a generar ingresos con IA, redes sociales y automatización.</p>
     <div class="ice">
       <h2>Tu membresía incluye</h2>
-      <p><b>Bonos con clases en vivo</b> para acelerar tu aprendizaje.</p>
-      <p><b>Plantilla premium</b> valorada en $49.99.</p>
-      <p><b>Video tutorial de inicio</b> para que no te pierdas.</p>
+      <p><b>Acceso a la plataforma de Wealth Step by Step:</b> Aprende a generar ingresos con herramientas de IA y automatización.</p>
+      <p><b>Bonos con clases en vivo:</b> Sesiones en directo para resolver tus dudas.</p>
+      <p><b>Forma de pago:</b> El registro tiene un costo de $30 USD (pago único). Una vez dentro, puedes acceder a la plantilla premium por $49.99.</p>
+      <p><b>Estructura de comisiones:</b> Ganas $10 por tus primeros 10 referidos directos (en 3 niveles), $2 de los niveles 2 al 7, y $3 por el nivel 8.</p>
     </div>
     <div class="facts">
       <div class="fact"><small>COMUNIDAD</small><b>AIViral Impacto</b></div>
@@ -370,7 +371,7 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
   </div>
 </section>
 
-<!-- PLANTILLA PREMIUM (AHORA AL FINAL) -->
+<!-- PLANTILLA PREMIUM -->
 <section>
   <div class="wrap">
     <h2 class="title">Te gustaría saber cómo ganar hoy mismo <span class="grad">$30 a $150 por día extra</span> aparte del sistema de Wealthstepbystep con el mismo trabajo?</h2>
@@ -402,10 +403,12 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
   </div>
 </section>
 
-<!-- FOOTER -->
+<!-- FOOTER CON AVISO LEGAL -->
 <footer>
   <p>© 2026 Aiviralana · AIViral Impacto. Todos los derechos reservados.</p>
-  <p style="margin-top:12px;font-size:12px;line-height:1.55">Los resultados pueden variar. Esta página es informativa y no forma parte de Facebook, Instagram, WhatsApp ni YouTube.</p>
+  <p style="margin-top:12px;font-size:12px;line-height:1.55">
+    <strong>Aviso legal:</strong> Aiviralana no es propietario de Wealthstepbystep.net ni representa oficialmente a la empresa matriz. Aiviralana es una marca independiente que comparte los servicios y productos de Wealthstepbystep como afiliado independiente. Los resultados pueden variar según el esfuerzo y la constancia. Esta página no forma parte de Facebook, Instagram, WhatsApp ni YouTube.
+  </p>
 </footer>
 
 <script>
@@ -422,7 +425,7 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
   },1000);
 })();
 
-// Lógica de la Calculadora Mejorada
+// Lógica de la Calculadora
 (function(){
   var ref = document.getElementById('ref'),
       red = document.getElementById('red'),
@@ -441,7 +444,7 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
     
     // Cálculos
     var directosMes = (r * 4) * 25; // Semanal x 4 semanas x $25
-    // Derrame aproximado: Simulamos un promedio de $2 por persona en la red basado en la estructura
+    // Derrame aproximado: Simulamos un promedio de $2.5 por persona en la red basado en la estructura
     var derrameMes = redVal * 2.5; 
     
     var totalMes = directosMes + derrameMes;
