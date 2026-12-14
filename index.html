@@ -212,15 +212,15 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
 </head>
 <body>
 
-<!-- WhatsApp flotante visible -->
-<a href="https://wa.me/524776152686?text=Hola%2C%20necesito%20ayuda%20con%20la%20suscripci%C3%B3n%20a%20Aiviralana"
+<!-- WhatsApp flotante visible (MENSAJE ACTUALIZADO) -->
+<a href="https://wa.me/524776152686?text=Hola%2C%20necesito%20ayuda%20con%20la%20suscripci%C3%B3n.%20Mi%20nombre%20es:%20"
    class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Ayuda por WhatsApp">
   <span style="font-size:22px">💬</span>
   <span><small>Ayuda con la suscripción</small><strong>Chatea aquí</strong></span>
 </a>
 
-<!-- WhatsApp flotante OCULTO -->
-<a href="https://wa.me/524776152686?text=Si%20necesitas%20ayuda%20para%20la%20suscripci%C3%B3n%20chatea%20aqu%C3%AD"
+<!-- WhatsApp flotante OCULTO (MENSAJE ACTUALIZADO) -->
+<a href="https://wa.me/524776152686?text=Hola%2C%20necesito%20ayuda%20con%20la%20suscripci%C3%B3n.%20Mi%20nombre%20es:%20"
    class="wa-hidden" target="_blank" rel="noopener noreferrer"
    aria-label="Si necesitas ayuda para la suscripción chatea aquí"
    title="Si necesitas ayuda para la suscripción chatea aquí"></a>
@@ -241,7 +241,7 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
     <div class="video" style="margin-top:32px;">
       <iframe
         src="https://www.youtube.com/embed/TRQ9HXVQxNw"
-        title="Presentación Aiviralana"
+        title="Presentación"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen></iframe>
@@ -546,12 +546,12 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
 </footer>
 
 <script>
-// Formulario del segundo video → WhatsApp
+// Formulario del segundo video → WhatsApp (MENSAJE ACTUALIZADO)
 document.getElementById('leadForm').addEventListener('submit', function(e){
   e.preventDefault();
   var nombre = document.getElementById('nombre').value.trim();
   var email = document.getElementById('email').value.trim();
-  var msg = 'Hola, necesito ayuda para la suscripción a Aiviralana.%0A%0ANombre: ' + encodeURIComponent(nombre) + '%0AEmail: ' + encodeURIComponent(email);
+  var msg = 'Hola, necesito ayuda con la suscripción.%0A%0ANombre: ' + encodeURIComponent(nombre) + '%0AEmail: ' + encodeURIComponent(email);
   window.open('https://wa.me/524776152686?text=' + msg, '_blank');
 });
 
