@@ -125,7 +125,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--p3);outline-offset:
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   margin: 30px 0;
-  padding-bottom: 10px; /* Espacio para scrollbar */
+  padding-bottom: 10px;
 }
 
 .smart-table{width:100%; min-width: 600px; border-collapse:collapse;background:rgba(255,255,255,.03);border-radius:16px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.3)}
@@ -189,12 +189,121 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--p3);outline-offset:
 .step h3{font-size:21px;margin-bottom:8px}
 .step p{color:var(--mut);font-size:16px}
 
-/* NUEVO BLOQUE DE PLANTILLA */
-.tpl-promo-box{max-width:720px;margin:40px auto;padding:40px;background:linear-gradient(135deg,rgba(255,255,255,.05),rgba(255,255,255,.01));border:1px solid var(--line);border-radius:24px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.2)}
-.tpl-promo-box h3{font-size:clamp(24px,4vw,32px);color:var(--gold);margin-bottom:20px;line-height:1.3}
-.tpl-promo-box p{font-family:'Playfair Display',serif;font-size:clamp(16px,2.5vw,20px);color:var(--mut);margin-bottom:24px;line-height:1.6}
-.tpl-promo-box .btn-cart{background:linear-gradient(90deg,#22c55e,#16a34a);box-shadow:0 10px 30px rgba(34,197,94,.3);margin:10px 0}
-.tpl-promo-box .btn-cart:hover{box-shadow:0 16px 45px rgba(34,197,94,.5)}
+/* NUEVA SECCIÓN DE PLANTILLA MEJORADA */
+.tpl-promo-box {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 50px 36px;
+  background: linear-gradient(160deg, rgba(255,212,77,.15), rgba(255,255,255,.02));
+  border: 2px solid var(--gold);
+  border-radius: 32px;
+  text-align: center;
+  box-shadow: 0 0 60px rgba(255,212,77,.15);
+  position: relative;
+  overflow: hidden;
+}
+.tpl-promo-box::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(from 0deg, transparent, rgba(255,212,77,.15), transparent 30%);
+  animation: spin 8s linear infinite;
+  z-index: 0;
+  pointer-events: none;
+}
+.tpl-promo-box > * {
+  position: relative;
+  z-index: 1;
+}
+.tpl-badge {
+  display: inline-block;
+  background: var(--gold);
+  color: #2a1500;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 6px 16px;
+  border-radius: 99px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.tpl-promo-box h3 {
+  font-size: clamp(24px, 4vw, 34px);
+  color: #fff;
+  margin-bottom: 24px;
+  line-height: 1.25;
+}
+.tpl-promo-box .price-tag {
+  font-size: clamp(48px, 8vw, 72px);
+  font-weight: 800;
+  color: var(--gold);
+  line-height: 1;
+  margin: 10px 0 20px;
+  text-shadow: 0 0 30px rgba(255,212,77,.4);
+}
+.tpl-promo-box .price-tag small {
+  font-size: 18px;
+  color: var(--mut);
+  font-weight: 600;
+  display: block;
+  margin-top: 8px;
+}
+.tpl-promo-box p {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(18px, 2.5vw, 22px);
+  color: var(--tx);
+  margin-bottom: 28px;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.tpl-benefit-list {
+  list-style: none;
+  text-align: left;
+  max-width: 560px;
+  margin: 0 auto 32px;
+  display: grid;
+  gap: 14px;
+}
+.tpl-benefit-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 16px;
+  color: var(--mut);
+}
+.tpl-benefit-list li::before {
+  content: "✓";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--p);
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  flex: none;
+  margin-top: 3px;
+}
+.tpl-benefit-list li b {
+  color: var(--tx);
+}
+.tpl-promo-box .btn-cart {
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  box-shadow: 0 10px 30px rgba(34,197,94,.4);
+  margin: 0;
+  font-size: 18px;
+  padding: 18px 40px;
+}
+.tpl-promo-box .btn-cart:hover {
+  box-shadow: 0 16px 45px rgba(34,197,94,.6);
+}
 
 /* Footer */
 footer{padding:60px 20px 120px;text-align:center;border-top:1px solid var(--line);color:var(--mut);font-size:14px;max-width:760px;margin:auto}
@@ -207,19 +316,20 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
   .wa-float{padding:12px 16px;font-size:13px}
   .offer .btn { margin-bottom: 50px; }
   .levels-table th, .levels-table td{padding:12px 8px;font-size:13px}
+  .tpl-promo-box { padding: 36px 20px; }
 }
 </style>
 </head>
 <body>
 
-<!-- WhatsApp flotante visible (MENSAJE ACTUALIZADO) -->
+<!-- WhatsApp flotante visible -->
 <a href="https://wa.me/524776152686?text=Hola%2C%20necesito%20ayuda%20con%20la%20suscripci%C3%B3n.%20Mi%20nombre%20es:%20"
    class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Ayuda por WhatsApp">
   <span style="font-size:22px">💬</span>
   <span><small>Ayuda con la suscripción</small><strong>Chatea aquí</strong></span>
 </a>
 
-<!-- WhatsApp flotante OCULTO (MENSAJE ACTUALIZADO) -->
+<!-- WhatsApp flotante OCULTO -->
 <a href="https://wa.me/524776152686?text=Hola%2C%20necesito%20ayuda%20con%20la%20suscripci%C3%B3n.%20Mi%20nombre%20es:%20"
    class="wa-hidden" target="_blank" rel="noopener noreferrer"
    aria-label="Si necesitas ayuda para la suscripción chatea aquí"
@@ -373,13 +483,12 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
   </div>
 </section>
 
-<!-- TABLA INTELIGENTE DE CRECIMIENTO (CON SCROLL RESPONSIVO) -->
+<!-- TABLA INTELIGENTE DE CRECIMIENTO -->
 <section>
   <div class="wrap">
     <h2 class="title">Tabla de <span class="grad">Crecimiento y Ganancias</span></h2>
     <p class="sub">Observa cómo se expande tu red semana tras semana con la duplicación 3x3 hasta el nivel 8. Los ingresos acumulados son el potencial máximo.</p>
     
-    <!-- Contenedor para permitir el deslizamiento horizontal de la tabla en móviles sin romper el fondo -->
     <div class="table-responsive">
       <table class="smart-table">
         <thead>
@@ -518,20 +627,32 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
   </div>
 </section>
 
-<!-- NUEVO BLOQUE DE PLANTILLA -->
+<!-- NUEVA SECCIÓN DE PLANTILLA MEJORADA -->
 <section>
   <div class="wrap">
     <div class="tpl-promo-box">
       
+      <span class="tpl-badge">Oferta Exclusiva</span>
+      
       <h3>¿Te gustaría ganar hoy mismo con esta plantilla?</h3>
       
-      <p>
-        Con esta plantilla tú puedes ganar desde <b>$30</b> por cada suscriptor que la adquiera. 
-        Te ayuda a simplificar el trabajo, ahorrar tiempo en explicar el proyecto, 
-        además ganas por el mismo trabajo.
-      </p>
+      <div class="price-tag">
+        $49.99
+        <small>Pago único al año</small>
+      </div>
       
-      <a href="mailto:Aiviraljobs@gmail.com?subject=Quiero%20agregar%20la%20plantilla%20al%20carrito&body=Hola,%20estoy%20interesado%20en%20agregar%20la%20plantilla%20a%20mi%20carrito.%20Mi%20nombre%20es:%20" class="btn btn-cart">🛒 Agrega al carrito</a>
+      <p>
+        Agrega esta página a la orden y obtén los derechos para ganar <b>$30 al instante</b> por cada persona que la adquiera.
+      </p>
+
+      <ul class="tpl-benefit-list">
+        <li><b>Gana $30 de comisión</b> por cada venta que se genere.</li>
+        <li><b>Automatización total:</b> Deja que este sistema presente, explique y venda por ti mientras haces otras cosas.</li>
+        <li><b>Ahorra tiempo:</b> Ya no tendrás que explicar el proyecto manualmente, la plantilla lo hace por ti.</li>
+        <li><b>Ingresos por el mismo trabajo:</b> Monetiza tu esfuerzo de forma pasiva.</li>
+      </ul>
+      
+      <a href="mailto:Aiviraljobs@gmail.com?subject=Quiero%20agregar%20la%20plantilla%20a%20mi%20orden&body=Hola,%20estoy%20interesado%20en%20agregar%20la%20plantilla%20a%20mi%20orden.%20Mi%20nombre%20es:%20" class="btn btn-cart">🛒 Agrega esta página a la orden</a>
       
     </div>
   </div>
@@ -546,7 +667,7 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
 </footer>
 
 <script>
-// Formulario del segundo video → WhatsApp (MENSAJE ACTUALIZADO)
+// Formulario del segundo video → WhatsApp
 document.getElementById('leadForm').addEventListener('submit', function(e){
   e.preventDefault();
   var nombre = document.getElementById('nombre').value.trim();
